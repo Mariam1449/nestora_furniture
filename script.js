@@ -335,7 +335,7 @@ function openProductModal(productCard) {
   modalCategory.textContent = activeProduct.category;
   modalMaterial.textContent = activeProduct.material;
   modalSize.textContent = activeProduct.size;
-  modalWhatsapp.href = `https://wa.me/923001234567?text=${encodeURIComponent(`Hello Nestora, I want to buy the ${activeProduct.name}.`)}`;
+  modalWhatsapp.href = `https://wa.me/923064091202?text=${encodeURIComponent(`Hello Nestora, I want to buy the ${activeProduct.name}.`)}`;
   modalAddToCart.textContent = "Add to Cart";
   modalAddToCart.classList.remove("is-added");
 

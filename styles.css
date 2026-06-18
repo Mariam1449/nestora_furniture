@@ -26,7 +26,7 @@ html {
 
 body {
   margin: 0;
-  font-family: "Manrope", sans-serif;
+  font-family: var(--font-manrope), sans-serif;
   color: var(--ink);
   background:
     radial-gradient(circle at top left, rgba(166, 107, 63, 0.16), transparent 30%),
@@ -110,7 +110,7 @@ button {
   border-radius: 50%;
   background: linear-gradient(145deg, var(--accent), var(--accent-deep));
   color: #fff7ef;
-  font-family: "Cormorant Garamond", serif;
+  font-family: var(--font-cormorant), serif;
   font-size: 1.45rem;
   font-weight: 700;
   box-shadow: 0 14px 32px rgba(111, 70, 40, 0.25);
@@ -326,14 +326,14 @@ button {
 .cta-card h2,
 .showcase-card h2 {
   margin: 0;
-  font-family: "Cormorant Garamond", serif;
-  font-weight: 600;
+  font-family: var(--font-cormorant), serif;
+  font-weight: 500;
   letter-spacing: -0.03em;
   line-height: 0.95;
 }
 
 .hero h1 {
-  font-size: clamp(2.2rem, 3.4vw, 3.8rem);
+  font-size: clamp(1.7rem, 2.35vw, 2.75rem);
   max-width: 13ch;
   line-height: 0.9;
 }
@@ -574,14 +574,14 @@ button {
 }
 
 .collections .section-heading h2 {
-  font-size: clamp(2rem, 3.2vw, 3.4rem);
+  font-size: clamp(1.75rem, 2.55vw, 2.85rem);
   max-width: none;
 }
 
 .section-heading h2,
 .space-card h2,
 .cta-card h2 {
-  font-size: clamp(2.5rem, 4vw, 4.3rem);
+  font-size: clamp(1.85rem, 2.75vw, 3rem);
 }
 
 .section-heading p:last-child,
@@ -685,23 +685,23 @@ button {
 }
 
 .visual-living {
-  background-image: linear-gradient(rgba(12, 10, 8, 0.12), rgba(12, 10, 8, 0.28)), url("assets/collections/contour-seating.png");
+  background-image: linear-gradient(rgba(12, 10, 8, 0.12), rgba(12, 10, 8, 0.28)), url("/assets/collections/contour-seating.png");
 }
 
 .visual-dining {
-  background-image: linear-gradient(rgba(12, 10, 8, 0.12), rgba(12, 10, 8, 0.28)), url("assets/collections/gathering-tables.png");
+  background-image: linear-gradient(rgba(12, 10, 8, 0.12), rgba(12, 10, 8, 0.28)), url("/assets/collections/gathering-tables.png");
 }
 
 .visual-bedroom {
-  background-image: linear-gradient(rgba(12, 10, 8, 0.12), rgba(12, 10, 8, 0.28)), url("assets/collections/calm-retreats.png");
+  background-image: linear-gradient(rgba(12, 10, 8, 0.12), rgba(12, 10, 8, 0.28)), url("/assets/collections/calm-retreats.png");
 }
 
 .visual-office {
-  background-image: linear-gradient(rgba(12, 10, 8, 0.12), rgba(12, 10, 8, 0.28)), url("assets/collections/workspace-systems.png");
+  background-image: linear-gradient(rgba(12, 10, 8, 0.12), rgba(12, 10, 8, 0.28)), url("/assets/collections/workspace-systems.png");
 }
 
 .visual-accent {
-  background-image: linear-gradient(rgba(12, 10, 8, 0.12), rgba(12, 10, 8, 0.28)), url("assets/collections/statement-objects.png");
+  background-image: linear-gradient(rgba(12, 10, 8, 0.12), rgba(12, 10, 8, 0.28)), url("/assets/collections/statement-objects.png");
 }
 
 .card-visual {
@@ -768,9 +768,9 @@ button {
 .craft-intro h2 {
   margin: 0;
   max-width: 13ch;
-  font-family: "Cormorant Garamond", serif;
-  font-size: clamp(2.2rem, 3.3vw, 3.55rem);
-  font-weight: 600;
+  font-family: var(--font-cormorant), serif;
+  font-size: clamp(1.8rem, 2.45vw, 2.7rem);
+  font-weight: 500;
   letter-spacing: -0.035em;
   line-height: 0.95;
   text-wrap: balance;
@@ -944,15 +944,15 @@ button {
 }
 
 .craft-visual-material {
-  background-image: linear-gradient(rgba(12, 10, 8, 0.06), rgba(12, 10, 8, 0.14)), url("assets/collections/gathering-tables.png");
+  background-image: linear-gradient(rgba(12, 10, 8, 0.06), rgba(12, 10, 8, 0.14)), url("/assets/collections/gathering-tables.png");
 }
 
 .craft-visual-planning {
-  background-image: linear-gradient(rgba(12, 10, 8, 0.08), rgba(12, 10, 8, 0.12)), url("assets/hero/executive-office.png");
+  background-image: linear-gradient(rgba(12, 10, 8, 0.08), rgba(12, 10, 8, 0.12)), url("/assets/hero/executive-office.png");
 }
 
 .craft-visual-finish {
-  background-image: linear-gradient(rgba(12, 10, 8, 0.05), rgba(12, 10, 8, 0.12)), url("assets/collections/calm-retreats.png");
+  background-image: linear-gradient(rgba(12, 10, 8, 0.05), rgba(12, 10, 8, 0.12)), url("/assets/collections/calm-retreats.png");
 }
 
 .bestsellers .section-heading {
@@ -1064,19 +1064,19 @@ button {
 }
 
 .product-sofa {
-  background-image: linear-gradient(rgba(12, 10, 8, 0.1), rgba(12, 10, 8, 0.14)), url("assets/hero/living-room.png");
+  background-image: linear-gradient(rgba(12, 10, 8, 0.1), rgba(12, 10, 8, 0.14)), url("/assets/hero/living-room.png");
 }
 
 .product-table {
-  background-image: linear-gradient(rgba(12, 10, 8, 0.08), rgba(12, 10, 8, 0.14)), url("assets/collections/gathering-tables.png");
+  background-image: linear-gradient(rgba(12, 10, 8, 0.08), rgba(12, 10, 8, 0.14)), url("/assets/collections/gathering-tables.png");
 }
 
 .product-bed {
-  background-image: linear-gradient(rgba(12, 10, 8, 0.08), rgba(12, 10, 8, 0.14)), url("assets/collections/calm-retreats.png");
+  background-image: linear-gradient(rgba(12, 10, 8, 0.08), rgba(12, 10, 8, 0.14)), url("/assets/collections/calm-retreats.png");
 }
 
 .product-office {
-  background-image: linear-gradient(rgba(12, 10, 8, 0.1), rgba(12, 10, 8, 0.16)), url("assets/collections/workspace-systems.png");
+  background-image: linear-gradient(rgba(12, 10, 8, 0.1), rgba(12, 10, 8, 0.16)), url("/assets/collections/workspace-systems.png");
 }
 
 .product-category-pill {
@@ -1750,7 +1750,7 @@ button {
 
 .testimonial .section-heading h2 {
   max-width: none;
-  font-size: 3.4rem;
+  font-size: 2.55rem;
   line-height: 0.98;
 }
 
@@ -1849,7 +1849,7 @@ button {
     linear-gradient(145deg, rgba(255, 255, 255, 0.14), rgba(255, 255, 255, 0)),
     linear-gradient(145deg, #8c5b34, #5f3b24);
   color: #fffdf8;
-  font-family: "Cormorant Garamond", serif;
+  font-family: var(--font-cormorant), serif;
   font-size: 2.35rem;
   line-height: 1;
   box-shadow: 0 16px 26px rgba(95, 59, 36, 0.22);
@@ -1955,7 +1955,7 @@ button {
 
 .journal .section-heading h2 {
   max-width: none;
-  font-size: 3.4rem;
+  font-size: 2.55rem;
   line-height: 0.96;
 }
 
@@ -2087,14 +2087,16 @@ button {
   display: grid;
   grid-template-columns: minmax(0, 1.22fr) minmax(19rem, 0.78fr);
   gap: 1.1rem;
-  align-items: start;
+  align-items: stretch;
 }
 
 .cta-copy {
-  display: grid;
-  align-content: start;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
   gap: 1rem;
-  padding: 1.1rem 0.65rem 0.5rem 0.75rem;
+  height: 100%;
+  padding: 1.1rem 0.65rem 0.1rem 0.75rem;
 }
 
 .cta-copy .eyebrow {
@@ -2103,7 +2105,7 @@ button {
 
 .cta-copy h2 {
   max-width: none;
-  font-size: 3.4rem;
+  font-size: 2.55rem;
   line-height: 0.96;
 }
 
@@ -2115,12 +2117,43 @@ button {
   line-height: 1.68;
 }
 
-.cta-features {
+.cta-proof {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.8rem;
+  width: 100%;
+  max-width: 39rem;
+}
+
+.cta-proof article {
+  display: grid;
+  gap: 0.35rem;
+  padding: 0.95rem 1rem;
+  border-radius: 1rem;
+  background: linear-gradient(180deg, rgba(255, 252, 247, 0.74), rgba(248, 241, 232, 0.48));
+  border: 1px solid rgba(190, 164, 135, 0.18);
+}
+
+.cta-proof strong {
+  color: #2d2721;
+  font-size: 0.86rem;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+}
+
+.cta-proof span {
+  color: #786c60;
+  font-size: 0.82rem;
+  line-height: 1.55;
+}
+
+.cta-features {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: 0;
-  max-width: 25rem;
-  margin-top: 0.2rem;
+  max-width: 34rem;
+  margin-top: auto;
+  width: 100%;
 }
 
 .cta-features article {
@@ -2201,7 +2234,7 @@ button {
 
 .cta-side-copy strong {
   color: #2f2720;
-  font-family: "Cormorant Garamond", serif;
+  font-family: var(--font-cormorant), serif;
   font-size: clamp(1.7rem, 1.9vw, 2.05rem);
   font-weight: 600;
   line-height: 1;
@@ -2326,40 +2359,6 @@ button {
   color: #7b6d60;
   font-size: 0.85rem;
   line-height: 1.55;
-}
-
-.cta-strip {
-  display: grid;
-  grid-template-columns: auto 1fr;
-  gap: 1.4rem;
-  align-items: center;
-  padding: 0.95rem 0.7rem 0;
-  border-top: 1px solid rgba(190, 164, 135, 0.22);
-}
-
-.cta-strip span:first-child {
-  color: #2f2720;
-  font-family: "Cormorant Garamond", serif;
-  font-size: 1.55rem;
-}
-
-.cta-strip span:last-child {
-  position: relative;
-  padding-left: 1.35rem;
-  color: #7a6d61;
-  font-size: 0.95rem;
-  line-height: 1.6;
-}
-
-.cta-strip span:last-child::before {
-  content: "";
-  position: absolute;
-  left: 0;
-  top: 50%;
-  width: 1px;
-  height: 1.4rem;
-  background: rgba(190, 164, 135, 0.32);
-  transform: translateY(-50%);
 }
 
 .site-footer {
@@ -2732,26 +2731,16 @@ button {
     font-size: clamp(2.35rem, 6vw, 3.2rem);
   }
 
+  .cta-proof {
+    max-width: none;
+  }
+
   .cta-main {
     grid-template-columns: 1fr;
   }
 
   .cta-side {
     order: 2;
-  }
-
-  .cta-strip {
-    grid-template-columns: 1fr;
-    gap: 0.8rem;
-    padding-inline: 0;
-  }
-
-  .cta-strip span:last-child {
-    padding-left: 0;
-  }
-
-  .cta-strip span:last-child::before {
-    display: none;
   }
 
   .journal-card:nth-child(3) {
@@ -2882,6 +2871,10 @@ button {
   .cta-features {
     grid-template-columns: 1fr;
     max-width: 100%;
+  }
+
+  .cta-proof {
+    grid-template-columns: 1fr;
   }
 
   .cta-features article {
